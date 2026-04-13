@@ -1,0 +1,710 @@
+2026-03-25 16:23:51,959 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 16:23:52,841 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 16:24:27,633 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 16:24:27,860 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:24:48,822 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:24:49,038 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:25:18,398 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:25:19,202 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:25:19,420 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:31:36,520 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:31:36,520 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:31:36,524 | [33mWARNING[0m | database.db | get_async_session:87 | Using MockSession due to: DLL load failed while importing _greenlet: The specified module could not be found.
+2026-03-25 16:31:36,524 | [33mWARNING[0m | database.db | get_async_session:87 | Using MockSession due to: DLL load failed while importing _greenlet: The specified module could not be found.
+2026-03-25 16:31:36,746 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:31:36,746 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:31:36,753 | [32mINFO[0m | database.db | init_db:103 | Skipping database initialization (using MockSession)
+2026-03-25 16:31:36,753 | [32mINFO[0m | database.db | init_db:103 | Skipping database initialization (using MockSession)
+2026-03-25 16:31:36,754 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 16:31:36,755 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 16:31:40,914 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 16:31:40,914 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 16:31:40,923 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 16:31:40,923 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 16:31:40,925 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 16:31:40,925 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 16:31:55,973 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 16:31:55,976 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 16:31:56,023 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 16:31:56,025 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 16:31:56,950 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:31:56,954 | [33mWARNING[0m | database.db | get_async_session:90 | Using MockSession due to: DLL load failed while importing _greenlet: The specified module could not be found.
+2026-03-25 16:31:56,970 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 16:31:56,974 | [33mWARNING[0m | database.db | get_async_session:90 | Using MockSession due to: DLL load failed while importing _greenlet: The specified module could not be found.
+2026-03-25 16:31:57,168 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:31:57,176 | [32mINFO[0m | database.db | init_db:106 | Skipping database initialization (using MockSession)
+2026-03-25 16:31:57,178 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 16:31:57,188 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 16:31:57,196 | [32mINFO[0m | database.db | init_db:106 | Skipping database initialization (using MockSession)
+2026-03-25 16:31:57,199 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 16:32:01,291 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 16:32:01,292 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 16:32:01,292 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 16:32:01,307 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 16:32:01,308 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 16:32:01,308 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:03:37,660 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:03:37,664 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:03:37,665 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:03:38,467 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:03:39,017 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:03:39,017 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:03:39,366 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:03:40,496 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:03:40,814 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:04:02,713 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:04:02,715 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:04:02,722 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:04:02,724 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:04:02,792 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:04:02,798 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:04:02,947 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:04:02,947 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:04:02,949 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:04:02,949 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:04:02,949 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:04:02,949 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:04:03,027 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:04:03,035 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:04:03,036 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:04:07,059 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:04:07,060 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:04:07,060 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:04:07,060 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:04:07,060 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:04:07,204 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:04:07,211 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:04:07,212 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:04:18,595 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:04:18,597 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:04:19,536 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:04:19,543 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:04:19,751 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:04:19,758 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:04:19,759 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:04:23,871 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:04:23,871 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:04:23,871 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:07:43,327 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:07:43,328 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:07:43,327 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:07:43,329 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:07:44,948 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:07:44,948 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:07:44,950 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:07:45,253 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:07:45,254 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:07:45,254 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:07:45,255 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:07:45,255 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:07:49,370 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:07:49,370 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:07:49,370 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:07:49,401 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:07:49,401 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:07:49,401 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:11:00,375 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:11:00,375 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:11:00,375 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:11:00,375 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:11:00,374 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:11:00,377 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:11:01,731 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:11:01,731 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:11:01,732 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:11:01,732 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:11:01,890 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:11:01,891 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:11:02,019 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:11:02,020 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:11:02,022 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:11:02,022 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:11:02,022 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:11:02,022 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:11:02,231 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:11:02,231 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:11:02,231 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:11:06,168 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:11:06,168 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:11:06,169 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:11:06,169 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:11:06,169 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:11:06,169 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:11:06,366 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:11:06,366 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:11:06,366 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:13:35,317 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:13:35,317 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:13:36,334 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:13:36,336 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:13:36,542 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:13:36,544 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:13:36,544 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:13:40,655 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:13:40,656 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:13:40,656 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:14:15,797 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:14:15,797 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:14:15,797 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:14:15,797 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:14:16,991 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:14:16,991 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:14:16,993 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:14:16,993 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:14:17,292 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:14:17,292 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:14:17,294 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:14:17,294 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:14:17,294 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:14:17,294 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:14:21,390 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:14:21,391 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:14:21,391 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:14:21,391 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:17:46,787 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:17:46,787 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:17:48,237 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:17:48,239 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:17:48,429 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:17:48,429 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:17:48,429 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:17:52,553 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:17:52,553 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:17:52,553 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:19:16,343 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:19:16,344 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:19:16,344 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:19:17,868 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:19:17,868 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set - using SQLite fallback
+2026-03-25 17:19:17,870 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:19:17,870 | [33mWARNING[0m | database.db | get_async_session:83 | Using MockSession due to greenlet failure
+2026-03-25 17:19:18,125 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:19:18,125 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:19:18,126 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:19:18,126 | [32mINFO[0m | database.db | init_db:108 | Skipping database initialization (using MockSession)
+2026-03-25 17:19:18,126 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:19:18,126 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:19:22,253 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:19:22,253 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:19:22,253 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:19:22,253 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:19:22,253 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:22:43,372 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:22:44,506 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:22:47,736 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:22:47,737 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:22:50,027 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:24:17,355 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:24:17,356 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:24:17,356 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:24:17,357 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:24:18,849 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:24:18,849 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:24:37,629 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:24:38,535 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,064 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,070 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,070 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,183 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,186 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:20,331 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:20,328 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:20,339 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:20,480 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:20,480 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:21,989 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:21,989 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:21,990 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:26:21,991 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:26:21,992 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:21,996 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:26:22,077 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:22,082 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:26:22,095 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:26:22,097 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:26:22,238 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:22,239 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:22,241 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:26:22,241 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:26:22,241 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:26:22,241 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:26:22,264 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:22,284 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:26:22,291 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:26:22,362 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:22,370 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:26:22,371 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:26:22,392 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:26:22,394 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:26:22,394 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:26:26,393 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:26:26,394 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:26:26,394 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:26:26,394 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:26:26,394 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:26:26,393 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:26:26,463 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:26:26,464 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:26:26,524 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:26:26,525 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:26:26,525 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:26:26,524 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:26:26,567 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:26:26,567 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:27:10,332 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:27:10,349 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:27:11,222 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:27:11,226 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:27:11,420 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:27:11,426 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:27:11,428 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:27:15,561 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:27:15,565 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:27:15,566 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:27:45,187 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:27:45,192 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:27:46,044 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:27:46,051 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:27:46,244 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:27:46,245 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:27:46,246 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:27:50,355 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:27:50,355 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:27:50,355 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:42:28,928 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:42:28,938 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:42:29,874 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:42:29,875 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:42:30,109 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:42:30,110 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:42:30,110 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:42:34,236 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:42:34,236 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:42:34,236 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:47:27,887 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:47:27,888 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:47:27,923 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:47:27,937 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:47:27,911 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:47:27,973 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:47:27,968 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:47:27,933 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:47:28,011 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:47:28,016 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:47:30,243 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:47:30,246 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:47:30,241 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:47:30,245 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:47:30,250 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:47:30,250 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:47:30,250 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:47:30,253 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:47:30,767 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:47:30,767 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:47:30,769 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:47:30,769 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:47:30,769 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:47:30,769 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:47:30,767 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:47:30,767 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:47:30,782 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:47:30,782 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:47:30,784 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:47:30,785 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:47:30,791 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:47:30,799 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:47:31,284 | [32mINFO[0m | main | lifespan:31 | AGI Startup Builder - Initializing...
+2026-03-25 17:47:31,298 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:47:31,300 | [32mINFO[0m | main | lifespan:35 | Database initialized
+2026-03-25 17:47:34,887 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:47:34,887 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:47:34,887 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:47:34,902 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:47:34,903 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:47:34,903 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:47:34,918 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:47:34,919 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:47:34,919 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:47:34,935 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:47:34,935 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:47:34,935 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:47:35,451 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:47:35,452 | [32mINFO[0m | main | lifespan:39 | Cache service ready
+2026-03-25 17:47:35,452 | [32mINFO[0m | main | lifespan:41 | Application ready!
+2026-03-25 17:56:04,392 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:56:04,394 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:56:04,407 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:56:04,410 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:56:04,410 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:56:04,408 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:56:04,407 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 17:56:04,410 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:56:04,410 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 17:56:05,780 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:56:05,780 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:56:05,780 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 17:56:05,780 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:56:05,781 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:56:05,781 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:56:05,781 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:56:05,781 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:56:05,872 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 17:56:05,873 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 17:56:06,027 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:56:06,027 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 17:56:06,027 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 17:56:06,027 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 17:56:06,027 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:56:06,030 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 17:56:06,188 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 17:56:06,190 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 17:56:06,190 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 17:56:10,156 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 17:56:10,157 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 17:56:10,307 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 17:56:10,308 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 17:56:10,308 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:01:36,951 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 18:01:36,956 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 18:01:36,956 | [32mINFO[0m | main | lifespan:45 | Shutting down services...
+2026-03-25 18:01:36,957 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 18:01:36,959 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 18:01:36,960 | [32mINFO[0m | main | lifespan:49 | Services shut down
+2026-03-25 18:01:38,890 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:01:38,893 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:01:38,954 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:01:38,954 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:01:38,956 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:01:38,956 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:01:39,103 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:01:39,105 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:01:39,105 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:01:39,157 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:01:39,158 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:01:39,158 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:01:39,159 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:01:39,159 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:01:43,228 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:01:43,228 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:01:43,228 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:01:43,247 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:01:43,247 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:01:43,248 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:01:43,248 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:01:43,248 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:01:43,248 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:08:18,911 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:08:18,912 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:08:18,911 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:08:18,911 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:08:18,913 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:08:18,913 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:08:18,911 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:08:18,911 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:08:18,914 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:08:18,914 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:08:21,694 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:08:21,696 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:08:21,696 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:08:21,698 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:08:21,740 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:08:21,742 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:08:21,764 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:08:21,764 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:08:21,766 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:08:21,767 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:08:22,103 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:08:22,103 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:08:22,103 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:08:22,107 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:08:22,107 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:08:22,107 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:08:22,108 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:08:22,109 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:08:22,110 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:08:22,113 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:08:22,113 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:08:22,194 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:08:22,196 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:08:22,197 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:08:26,243 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:08:26,244 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:08:26,244 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:08:26,244 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:08:26,244 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:08:26,259 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:08:26,259 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:08:26,259 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:08:26,259 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:08:26,259 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:08:26,259 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:08:26,325 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:08:26,326 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:08:26,326 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:11:38,265 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:11:38,266 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:11:38,486 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:11:38,486 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:11:38,487 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:11:38,487 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:11:40,301 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:11:40,302 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:11:40,450 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:11:40,452 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:11:40,452 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:11:40,606 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:11:40,608 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:11:40,609 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:11:40,763 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:11:40,763 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:11:40,765 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:11:40,765 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:11:40,765 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:11:44,742 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:11:44,742 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:11:44,742 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:11:44,867 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:11:44,868 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:11:44,868 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:11:44,868 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:11:44,868 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:16:39,579 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:16:39,580 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:16:39,799 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:16:39,800 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:16:39,830 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:16:39,831 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:16:40,619 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:16:40,620 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:16:40,864 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:16:40,865 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:16:40,866 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:16:44,981 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:16:44,981 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:16:44,981 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:17:28,044 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:17:28,047 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:17:28,059 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:17:28,060 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:17:28,060 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:17:28,060 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:17:28,060 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:17:28,063 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:17:28,060 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:17:28,065 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:17:29,659 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:17:29,661 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:17:29,661 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:17:29,661 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:17:29,663 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:17:29,663 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:17:29,663 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:17:29,663 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:17:29,941 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:17:29,941 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:17:29,941 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:17:29,942 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:17:29,942 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:17:29,944 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:17:29,944 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:17:29,944 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:17:29,944 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:17:34,073 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:17:34,073 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+s not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:17:34,073 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:17:34,073 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:17:34,083 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:19:29,764 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:19:31,779 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:19:31,779 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:19:31,779 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:19:31,783 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:19:31,788 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:19:31,791 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:19:31,816 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:19:31,822 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:19:31,881 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:19:31,883 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:19:32,003 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:19:32,003 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:19:32,003 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:19:32,006 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:19:32,006 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:19:32,007 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:19:32,007 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:19:32,007 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:19:32,007 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:19:32,043 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:19:32,047 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:19:32,047 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:19:32,097 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:19:32,097 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:19:32,105 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:19:36,092 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:19:36,092 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:19:36,092 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:19:36,092 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:19:36,092 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:19:36,142 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:19:36,142 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:19:36,142 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:19:36,143 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:19:36,143 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:19:36,143 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:19:36,225 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:19:36,225 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:19:36,226 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:31,093 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:24:31,093 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:24:31,093 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:24:31,093 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:24:31,095 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:24:31,095 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:24:31,095 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:24:31,093 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:24:31,095 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:24:32,503 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:24:32,505 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:32,507 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:32,509 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:24:32,509 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:32,509 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:32,511 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:32,511 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:32,511 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:32,513 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:33,016 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:33,024 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:24:33,024 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:24:33,041 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:33,044 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:24:33,044 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:24:33,837 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:33,837 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:24:33,837 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set â€” using SQLite fallback
+2026-03-25 18:24:33,837 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:33,837 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:33,837 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:34,043 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:34,043 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:34,043 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:34,044 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:24:34,045 | [32mINFO[0m | main | lifespan:36 | Database initialized
+se initialization (using MockSession)
+2026-03-25 18:24:34,045 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:24:37,157 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:24:37,157 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:37,157 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:37,157 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:37,157 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:38,069 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:38,069 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:24:38,071 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:38,072 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:24:38,123 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:24:38,123 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:38,123 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:38,123 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:38,123 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:38,150 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:24:38,150 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:38,150 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:38,262 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:38,262 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:24:38,262 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:24:38,262 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:24:38,263 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:24:38,263 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:24:42,380 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:24:42,380 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:42,380 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:24:42,380 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:24:42,380 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:43:49,006 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:43:49,011 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:43:49,017 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:43:49,011 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:43:49,024 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:43:49,024 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:43:49,036 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:43:49,030 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:43:49,044 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:43:51,523 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:43:51,526 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:43:51,526 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:43:51,828 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:43:51,828 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:43:51,833 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:43:51,833 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:43:51,833 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:43:55,942 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:43:55,942 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:43:55,942 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:43:55,942 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:43:55,942 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:43:55,942 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:48:50,614 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:48:50,614 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:48:50,725 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:48:50,725 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:48:52,296 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:48:52,298 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:48:52,393 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:48:52,396 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:48:52,517 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:48:52,519 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:48:52,519 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:48:52,609 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:48:52,609 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:48:52,609 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:48:56,651 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:48:56,651 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:48:56,651 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:48:56,713 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:48:56,713 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:48:56,713 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:58:51,678 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:58:51,681 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:58:51,788 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-25 18:58:51,791 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-25 18:58:55,765 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:58:55,765 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-25 18:58:55,771 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:58:55,771 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-25 18:58:56,093 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-25 18:58:56,093 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-25 18:58:56,417 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:58:56,420 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-25 18:58:56,423 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:58:56,424 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:58:56,424 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-25 18:58:56,424 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-25 18:59:00,629 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:59:00,629 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-25 18:59:00,629 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:59:00,629 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-25 18:59:00,629 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-25 18:59:00,629 | [32mINFO[0m | main | lifespan:42 | Application ready!

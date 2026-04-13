@@ -1,0 +1,12 @@
+2026-03-26 18:08:42,902 | [32mINFO[0m | database.db | get_database_url:28 | Using PostgreSQL database
+2026-03-26 18:08:42,902 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-26 18:08:43,238 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-26 18:08:44,088 | [32mINFO[0m | database.db | get_database_url:28 | Using PostgreSQL database
+2026-03-26 18:08:44,089 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-26 18:08:44,193 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-26 18:08:44,375 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-26 18:08:44,375 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-26 18:08:44,375 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-26 18:08:48,492 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-26 18:08:48,493 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-26 18:08:48,493 | [32mINFO[0m | main | lifespan:42 | Application ready!

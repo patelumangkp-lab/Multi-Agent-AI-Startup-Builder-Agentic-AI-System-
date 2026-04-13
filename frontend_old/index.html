@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGI Startup Builder — AI Startup Incubator</title>
+    <meta name="description" content="AI-powered startup incubator that generates comprehensive business plans using multi-agent collaboration.">
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' },
+                        surface: { 50:'#f8fafc',100:'#f1f5f9',700:'#1e293b',800:'#0f172a',900:'#020617' },
+                        accent: { 400:'#34d399',500:'#10b981',600:'#059669' },
+                        glow: { purple:'#a78bfa',blue:'#60a5fa',pink:'#f472b6',amber:'#fbbf24' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="dark bg-surface-900 text-white font-['Inter'] min-h-screen">
+
+    <!-- ═══ Animated background ═══ -->
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute -top-40 -right-40 w-[600px] h-[600px] rounded-full bg-gradient-to-br from-primary-600/20 to-glow-purple/10 blur-3xl animate-float"></div>
+        <div class="absolute -bottom-40 -left-40 w-[500px] h-[500px] rounded-full bg-gradient-to-tr from-accent-500/15 to-glow-blue/10 blur-3xl animate-float-delayed"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gradient-to-r from-glow-pink/5 to-glow-amber/5 blur-3xl animate-pulse-slow"></div>
+    </div>
+
+    <!-- ═══ Navigation ═══ -->
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center shadow-lg shadow-primary-500/25 group-hover:shadow-primary-500/50 transition-shadow">
+                    <i class="fas fa-rocket text-white text-lg"></i>
+                </div>
+                <span class="text-xl font-bold bg-gradient-to-r from-white to-surface-100 bg-clip-text text-transparent">AGI Startup Builder</span>
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="dashboard.html" class="px-4 py-2 text-sm text-surface-100/70 hover:text-white transition-colors">Dashboard</a>
+                <button id="historyBtn" class="px-4 py-2 text-sm rounded-lg border border-surface-700 text-surface-100/70 hover:border-primary-500 hover:text-primary-400 transition-all">
+                    <i class="fas fa-history mr-2"></i>History
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══ Hero Section ═══ -->
+    <main class="pt-32 pb-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <!-- Hero text -->
+            <div class="text-center mb-16 animate-fade-in-up">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-500/10 border border-primary-500/20 text-primary-400 text-sm mb-6">
+                    <span class="w-2 h-2 rounded-full bg-accent-500 animate-pulse"></span>
+                    Multi-Agent AI System
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    <span class="bg-gradient-to-r from-white via-primary-200 to-primary-400 bg-clip-text text-transparent">Build Your Startup</span>
+                    <br>
+                    <span class="bg-gradient-to-r from-accent-400 to-glow-blue bg-clip-text text-transparent">With AI Agents</span>
+                </h1>
+                <p class="text-lg text-surface-100/60 max-w-2xl mx-auto leading-relaxed">
+                    Enter your idea and let our AGI multi-agent system generate market research,
+                    product plans, tech architecture, marketing strategy, and financial projections — all in seconds.
+                </p>
+            </div>
+
+            <!-- ═══ Startup Form ═══ -->
+            <div class="max-w-3xl mx-auto animate-fade-in-up" style="animation-delay: 0.2s">
+                <div class="glass-card rounded-2xl p-8 md:p-10 border border-surface-700/50 hover:border-primary-500/30 transition-all duration-500">
+                    <form id="startupForm" class="space-y-8">
+                        <!-- Idea Input -->
+                        <div class="space-y-2">
+                            <label class="flex items-center gap-2 text-sm font-semibold text-surface-100/80">
+                                <i class="fas fa-lightbulb text-glow-amber"></i>
+                                Startup Idea
+                            </label>
+                            <textarea
+                                id="ideaInput"
+                                rows="4"
+                                placeholder="Describe your startup idea in detail... e.g., An AI-powered tutoring platform that adapts learning paths based on student performance using real-time analytics."
+                                class="w-full bg-surface-800/50 border border-surface-700 rounded-xl px-5 py-4 text-white placeholder-surface-100/30 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all resize-none"
+                                required
+                            ></textarea>
+                        </div>
+
+                        <!-- Market + Budget Row -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Target Market -->
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2 text-sm font-semibold text-surface-100/80">
+                                    <i class="fas fa-bullseye text-glow-pink"></i>
+                                    Target Market
+                                </label>
+                                <select
+                                    id="marketInput"
+                                    class="w-full bg-surface-800/50 border border-surface-700 rounded-xl px-5 py-4 text-white focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all appearance-none cursor-pointer"
+                                    required
+                                >
+                                    <option value="">Select market</option>
+                                    <option value="Technology">Technology</option>
+                                    <option value="Healthcare">Healthcare</option>
+                                    <option value="Education">Education</option>
+                                    <option value="Finance">Finance / FinTech</option>
+                                    <option value="E-Commerce">E-Commerce</option>
+                                    <option value="SaaS">SaaS / B2B</option>
+                                    <option value="AI/ML">AI / Machine Learning</option>
+                                    <option value="Entertainment">Entertainment</option>
+                                    <option value="Real Estate">Real Estate</option>
+                                    <option value="Food & Beverage">Food & Beverage</option>
+                                    <option value="Transportation">Transportation</option>
+                                    <option value="Energy">Clean Energy</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <!-- Budget -->
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2 text-sm font-semibold text-surface-100/80">
+                                    <i class="fas fa-wallet text-accent-400"></i>
+                                    Budget
+                                </label>
+                                <select
+                                    id="budgetInput"
+                                    class="w-full bg-surface-800/50 border border-surface-700 rounded-xl px-5 py-4 text-white focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all appearance-none cursor-pointer"
+                                    required
+                                >
+                                    <option value="">Select budget</option>
+                                    <option value="5000">$5,000 — Micro MVP</option>
+                                    <option value="10000">$10,000 — Bootstrap</option>
+                                    <option value="25000">$25,000 — Pre-Seed</option>
+                                    <option value="50000">$50,000 — Seed</option>
+                                    <option value="100000">$100,000 — Seed+</option>
+                                    <option value="250000">$250,000 — Series A</option>
+                                    <option value="500000">$500,000 — Series A+</option>
+                                    <option value="1000000">$1,000,000+ — Growth</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button
+                            type="submit"
+                            id="generateBtn"
+                            class="w-full py-4 rounded-xl font-bold text-lg bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-400 text-white shadow-lg shadow-primary-500/25 hover:shadow-primary-500/40 transition-all duration-300 flex items-center justify-center gap-3 group"
+                        >
+                            <i class="fas fa-wand-magic-sparkles group-hover:animate-spin-slow"></i>
+                            <span>Generate Startup Plan</span>
+                            <i class="fas fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                    </form>
+
+                    <!-- Loading State (hidden by default) -->
+                    <div id="loadingState" class="hidden mt-8 text-center">
+                        <div class="loader-ring mx-auto mb-4"></div>
+                        <p class="text-primary-400 font-medium animate-pulse">Initializing AI agents...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ═══ Features Grid ═══ -->
+            <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-6 animate-fade-in-up" style="animation-delay: 0.4s">
+                <div class="glass-card rounded-xl p-6 border border-surface-700/50 group hover:border-primary-500/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-glow-purple/20 to-primary-500/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-brain text-glow-purple text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Multi-Agent AI</h3>
+                    <p class="text-surface-100/50 text-sm">5 specialized AI agents collaborate — Manager, Planner, Executor, Critic, and Reporter.</p>
+                </div>
+                <div class="glass-card rounded-xl p-6 border border-surface-700/50 group hover:border-accent-500/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-accent-500/20 to-glow-blue/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-bolt text-accent-400 text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Lightning Fast</h3>
+                    <p class="text-surface-100/50 text-sm">Parallel skill execution with real-time WebSocket streaming. Full plans in seconds.</p>
+                </div>
+                <div class="glass-card rounded-xl p-6 border border-surface-700/50 group hover:border-glow-pink/30 transition-all duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-glow-pink/20 to-glow-amber/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-chart-line text-glow-pink text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold mb-2">Complete Analysis</h3>
+                    <p class="text-surface-100/50 text-sm">Market research, product plan, tech stack, marketing strategy, and financial projections.</p>
+                </div>
+            </div>
+
+            <!-- ═══ Agent Architecture Visual ═══ -->
+            <div class="mt-24 text-center animate-fade-in-up" style="animation-delay: 0.6s">
+                <h2 class="text-3xl font-bold mb-12 bg-gradient-to-r from-white to-surface-100/60 bg-clip-text text-transparent">Agent Workflow Architecture</h2>
+                <div class="flex flex-wrap justify-center items-center gap-4 max-w-4xl mx-auto">
+                    <div class="agent-node bg-gradient-to-br from-primary-600 to-primary-700"><i class="fas fa-play mr-2"></i>Start</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-glow-purple/80 to-primary-600"><i class="fas fa-search mr-2"></i>Idea Analyzer</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-glow-blue/80 to-primary-500"><i class="fas fa-map mr-2"></i>Planner</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-accent-500/80 to-accent-600"><i class="fas fa-code-branch mr-2"></i>Skill Router</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-glow-amber/80 to-glow-pink/80"><i class="fas fa-cogs mr-2"></i>Parallel Skills</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-glow-pink/80 to-red-500/80"><i class="fas fa-gavel mr-2"></i>Critic</div>
+                    <i class="fas fa-arrow-right text-surface-100/30 hidden md:block"></i>
+                    <div class="agent-node bg-gradient-to-br from-accent-500 to-accent-600"><i class="fas fa-file-alt mr-2"></i>Report</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="border-t border-surface-700/50 py-8 mt-16">
+        <div class="max-w-7xl mx-auto px-6 text-center text-surface-100/40 text-sm">
+            <p>AGI Multi-Agent Startup Builder — Powered by LangGraph, Groq, Gemini, and advanced AI</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script src="components/idea_form.js"></script>
+</body>
+</html>

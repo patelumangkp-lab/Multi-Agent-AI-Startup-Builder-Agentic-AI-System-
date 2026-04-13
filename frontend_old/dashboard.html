@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — AGI Startup Builder</title>
+    <meta name="description" content="Real-time AI agent progress and startup analysis dashboard.">
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50:'#eef2ff',100:'#e0e7ff',200:'#c7d2fe',300:'#a5b4fc',400:'#818cf8',500:'#6366f1',600:'#4f46e5',700:'#4338ca',800:'#3730a3',900:'#312e81' },
+                        surface: { 50:'#f8fafc',100:'#f1f5f9',700:'#1e293b',800:'#0f172a',900:'#020617' },
+                        accent: { 400:'#34d399',500:'#10b981',600:'#059669' },
+                        glow: { purple:'#a78bfa',blue:'#60a5fa',pink:'#f472b6',amber:'#fbbf24' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="dark bg-surface-900 text-white font-['Inter'] min-h-screen">
+
+    <!-- ═══ Animated Background ═══ -->
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-gradient-to-br from-primary-600/15 to-glow-purple/5 blur-3xl animate-float"></div>
+        <div class="absolute -bottom-40 -left-40 w-[400px] h-[400px] rounded-full bg-gradient-to-tr from-accent-500/10 to-glow-blue/5 blur-3xl animate-float-delayed"></div>
+    </div>
+
+    <!-- ═══ Navigation ═══ -->
+    <nav class="fixed top-0 w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center shadow-lg shadow-primary-500/25">
+                    <i class="fas fa-rocket text-white text-lg"></i>
+                </div>
+                <span class="text-xl font-bold bg-gradient-to-r from-white to-surface-100 bg-clip-text text-transparent">AGI Startup Builder</span>
+            </a>
+            <div class="flex items-center gap-4">
+                <a href="index.html" class="px-4 py-2 text-sm text-surface-100/70 hover:text-white transition-colors">
+                    <i class="fas fa-plus mr-1"></i>New Startup
+                </a>
+                <div id="statusBadge" class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs">
+                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                    Processing...
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══ Main Content ═══ -->
+    <main class="pt-24 pb-16 px-6">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- ─── Startup Header ─── -->
+            <div id="startupHeader" class="mb-8 animate-fade-in-up">
+                <h1 id="startupTitle" class="text-3xl font-bold mb-2">Generating Your Startup Plan...</h1>
+                <p id="startupSubtitle" class="text-surface-100/50">Our AI agents are collaborating to build your comprehensive startup analysis.</p>
+            </div>
+
+            <!-- ─── Progress Section ─── -->
+            <div id="progressSection" class="mb-10 animate-fade-in-up" style="animation-delay: 0.1s">
+                <div id="progressContainer" class="glass-card rounded-2xl p-6 border border-surface-700/50"></div>
+            </div>
+
+            <!-- ─── Results Section (hidden until complete) ─── -->
+            <div id="resultsSection" class="hidden">
+
+                <!-- Canvas Overview -->
+                <div class="mb-10 animate-fade-in-up">
+                    <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-th-large text-primary-400"></i>Startup Overview
+                    </h2>
+                    <div id="canvasContainer"></div>
+                </div>
+
+                <!-- ─── Tabbed Results ─── -->
+                <div class="mb-10 animate-fade-in-up" style="animation-delay: 0.1s">
+                    <div class="flex items-center gap-2 overflow-x-auto pb-2 mb-4" id="tabBar">
+                        <button class="tab-btn active" data-tab="market" onclick="DashboardController.switchTab('market')">
+                            <i class="fas fa-chart-line mr-1"></i>Market
+                        </button>
+                        <button class="tab-btn" data-tab="product" onclick="DashboardController.switchTab('product')">
+                            <i class="fas fa-box mr-1"></i>Product
+                        </button>
+                        <button class="tab-btn" data-tab="tech" onclick="DashboardController.switchTab('tech')">
+                            <i class="fas fa-code mr-1"></i>Tech
+                        </button>
+                        <button class="tab-btn" data-tab="finance" onclick="DashboardController.switchTab('finance')">
+                            <i class="fas fa-dollar-sign mr-1"></i>Finance
+                        </button>
+                        <button class="tab-btn" data-tab="marketing" onclick="DashboardController.switchTab('marketing')">
+                            <i class="fas fa-bullhorn mr-1"></i>Marketing
+                        </button>
+                        <button class="tab-btn" data-tab="analytics" onclick="DashboardController.switchTab('analytics')">
+                            <i class="fas fa-chart-bar mr-1"></i>Analytics
+                        </button>
+                    </div>
+
+                    <!-- Tab Panels -->
+                    <div id="tabMarket" class="tab-panel glass-card rounded-2xl p-6 border border-surface-700/50">
+                        <div class="markdown-content" id="marketContent"></div>
+                    </div>
+                    <div id="tabProduct" class="tab-panel glass-card rounded-2xl p-6 border border-surface-700/50 hidden">
+                        <div class="markdown-content" id="productContent"></div>
+                    </div>
+                    <div id="tabTech" class="tab-panel glass-card rounded-2xl p-6 border border-surface-700/50 hidden">
+                        <div class="markdown-content" id="techContent"></div>
+                    </div>
+                    <div id="tabFinance" class="tab-panel glass-card rounded-2xl p-6 border border-surface-700/50 hidden">
+                        <div class="markdown-content" id="financeContent"></div>
+                    </div>
+                    <div id="tabMarketing" class="tab-panel glass-card rounded-2xl p-6 border border-surface-700/50 hidden">
+                        <div class="markdown-content" id="marketingContent"></div>
+                    </div>
+                    <div id="tabAnalytics" class="tab-panel hidden">
+                        <div id="analyticsContainer"></div>
+                    </div>
+                </div>
+
+                <!-- Recommendations -->
+                <div id="recommendationsSection" class="mb-10 animate-fade-in-up" style="animation-delay: 0.2s">
+                    <h2 class="text-xl font-bold mb-4 flex items-center gap-2">
+                        <i class="fas fa-lightbulb text-glow-amber"></i>Recommendations
+                    </h2>
+                    <div id="recommendationsContent" class="glass-card rounded-2xl p-6 border border-surface-700/50"></div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script src="js/agents.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="components/progress_dashboard.js"></script>
+    <script src="components/startup_canvas.js"></script>
+    <script src="components/analytics_dashboard.js"></script>
+
+    <script>
+    /**
+     * Dashboard Controller — Manages the dashboard page lifecycle.
+     */
+    const DashboardController = {
+        startupId: null,
+        report: null,
+        pollInterval: null,
+
+        async init() {
+            // Get startup ID from URL
+            const params = new URLSearchParams(window.location.search);
+            this.startupId = parseInt(params.get('id'));
+
+            if (!this.startupId) {
+                document.getElementById('startupTitle').textContent = 'No Startup Selected';
+                document.getElementById('startupSubtitle').textContent = 'Go back and enter a startup idea.';
+                return;
+            }
+
+            // Initialize progress dashboard
+            ProgressDashboard.init('progressContainer');
+
+            // Connect WebSocket for real-time updates
+            App.connectWebSocket(this.startupId);
+            App.onProgress((data) => {
+                AgentTracker.handleProgress(data);
+
+                // Check if workflow is complete
+                if (data.report) {
+                    this.report = data.report;
+                    this.showResults(data.report);
+                }
+            });
+
+            // Also poll in case WebSocket misses the completion
+            this.pollInterval = setInterval(() => this.checkCompletion(), 5000);
+        },
+
+        async checkCompletion() {
+            try {
+                const data = await App.getReport(this.startupId);
+                if (data && data.market_research && !data.status) {
+                    this.report = data;
+                    this.showResults(data);
+                    clearInterval(this.pollInterval);
+                }
+            } catch (e) {
+                // Report not ready yet
+            }
+        },
+
+        showResults(report) {
+            // Update header
+            document.getElementById('startupTitle').textContent = report.idea || 'Startup Plan';
+            document.getElementById('startupSubtitle').textContent =
+                `${report.market || ''} • $${Number(report.budget || 0).toLocaleString()} budget • Score: ${Math.round(report.score || 0)}/100`;
+
+            // Update status badge
+            const badge = document.getElementById('statusBadge');
+            badge.className = 'flex items-center gap-2 px-3 py-1.5 rounded-full bg-green-500/10 border border-green-500/20 text-green-400 text-xs';
+            badge.innerHTML = '<span class="w-2 h-2 rounded-full bg-green-400"></span>Complete';
+
+            // Show results section
+            document.getElementById('resultsSection').classList.remove('hidden');
+
+            // Render canvas
+            StartupCanvas.render('canvasContainer', report);
+
+            // Render tab contents
+            document.getElementById('marketContent').innerHTML = App.renderMarkdown(report.market_research);
+            document.getElementById('productContent').innerHTML = App.renderMarkdown(report.product_plan);
+            document.getElementById('techContent').innerHTML = App.renderMarkdown(report.tech_architecture);
+            document.getElementById('financeContent').innerHTML = App.renderMarkdown(report.finance_plan);
+            document.getElementById('marketingContent').innerHTML = App.renderMarkdown(report.marketing_plan);
+
+            // Render recommendations
+            const critique = report.critique || {};
+            const recsEl = document.getElementById('recommendationsContent');
+            recsEl.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    ${(critique.recommendations || ['Validate with customers', 'Build MVP first', 'Track key metrics']).map((rec, i) => `
+                        <div class="flex items-start gap-3 p-4 rounded-xl bg-surface-800/30">
+                            <div class="w-8 h-8 rounded-lg bg-glow-amber/20 flex items-center justify-center flex-shrink-0">
+                                <span class="text-glow-amber font-bold text-sm">${i + 1}</span>
+                            </div>
+                            <p class="text-sm text-surface-100/60">${rec}</p>
+                        </div>
+                    `).join('')}
+                </div>
+                <div class="mt-4 p-4 rounded-xl bg-primary-500/5 border border-primary-500/10">
+                    <p class="text-sm text-surface-100/50">
+                        <i class="fas fa-info-circle text-primary-400 mr-2"></i>
+                        <strong class="text-surface-100/70">Investor Readiness:</strong>
+                        ${critique.investor_readiness ? critique.investor_readiness.replace(/_/g, ' ').toUpperCase() : 'N/A'}
+                    </p>
+                </div>
+            `;
+
+            // Load analytics charts
+            this.loadAnalytics();
+        },
+
+        async loadAnalytics() {
+            try {
+                const analytics = await App.getAnalytics(this.startupId);
+                AnalyticsDashboard.render('analyticsContainer', analytics);
+            } catch (e) {
+                console.warn('Analytics not available yet:', e);
+            }
+        },
+
+        switchTab(tabName) {
+            // Hide all panels
+            document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+            // Deactivate all buttons
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+
+            // Show selected panel
+            const panelId = 'tab' + tabName.charAt(0).toUpperCase() + tabName.slice(1);
+            const panel = document.getElementById(panelId);
+            if (panel) panel.classList.remove('hidden');
+
+            // Activate button
+            const btn = document.querySelector(`.tab-btn[data-tab="${tabName}"]`);
+            if (btn) btn.classList.add('active');
+
+            // Re-render charts if analytics tab
+            if (tabName === 'analytics') {
+                this.loadAnalytics();
+            }
+        }
+    };
+
+    // Initialize on load
+    document.addEventListener('DOMContentLoaded', () => DashboardController.init());
+    </script>
+</body>
+</html>

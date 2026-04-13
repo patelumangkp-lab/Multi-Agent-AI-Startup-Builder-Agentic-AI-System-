@@ -1,0 +1,27 @@
+2026-04-09 00:53:31,503 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-04-09 00:53:32,915 | [32mINFO[0m | services.llm_service | <module>:34 | LLM keys loaded — Groq: YES (gsk_...IpyY), Gemini: YES (AIza...ciSA), OpenRouter: YES (sk-o...077d), Together: YES (tgp_...dkvQ)
+2026-04-09 00:53:38,388 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-04-09 00:53:39,021 | [32mINFO[0m | services.llm_service | <module>:34 | LLM keys loaded — Groq: YES (gsk_...IpyY), Gemini: YES (AIza...ciSA), OpenRouter: YES (sk-o...077d), Together: YES (tgp_...dkvQ)
+2026-04-09 00:53:41,198 | [32mINFO[0m | main | lifespan:35 | AGI Startup Builder - Initializing...
+2026-04-09 00:53:41,249 | [32mINFO[0m | database.db | init_db:103 | Database tables created successfully
+2026-04-09 00:53:41,250 | [32mINFO[0m | main | lifespan:39 | Database initialized
+2026-04-09 00:53:45,747 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-04-09 00:53:45,748 | [32mINFO[0m | main | lifespan:43 | Cache service ready
+2026-04-09 00:53:45,749 | [32mINFO[0m | main | lifespan:45 | Application ready!
+2026-04-09 12:36:16,517 | [32mINFO[0m | api.chat_routes | chat_websocket:279 | Chat WebSocket disconnected for user #None
+2026-04-09 12:36:16,825 | [32mINFO[0m | api.chat_routes | chat_websocket:190 | Chat WebSocket connected for user #6
+2026-04-09 12:36:19,277 | [32mINFO[0m | api.chat_routes | chat_websocket:190 | Chat WebSocket connected for user #6
+2026-04-09 12:36:19,776 | [32mINFO[0m | services.llm_service | generate:195 | Calling LLM provider: groq (task: default, attempt: 1)
+2026-04-09 12:36:21,760 | [32mINFO[0m | services.llm_service | generate:203 | LLM response received from groq (1649 chars)
+2026-04-09 12:42:31,971 | [32mINFO[0m | api.chat_routes | chat_websocket:279 | Chat WebSocket disconnected for user #6
+2026-04-09 12:42:31,988 | [32mINFO[0m | api.chat_routes | chat_websocket:279 | Chat WebSocket disconnected for user #6
+2026-04-09 13:53:47,755 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-04-09 13:53:48,682 | [32mINFO[0m | services.llm_service | <module>:34 | LLM keys loaded — Groq: YES (gsk_...IpyY), Gemini: YES (AIza...ciSA), OpenRouter: YES (sk-o...077d), Together: YES (tgp_...dkvQ)
+2026-04-09 13:53:52,686 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-04-09 13:53:53,128 | [32mINFO[0m | services.llm_service | <module>:34 | LLM keys loaded — Groq: YES (gsk_...IpyY), Gemini: YES (AIza...ciSA), OpenRouter: YES (sk-o...077d), Together: YES (tgp_...dkvQ)
+2026-04-09 13:53:54,752 | [32mINFO[0m | main | lifespan:35 | AGI Startup Builder - Initializing...
+2026-04-09 13:53:54,789 | [32mINFO[0m | database.db | init_db:103 | Database tables created successfully
+2026-04-09 13:53:54,789 | [32mINFO[0m | main | lifespan:39 | Database initialized
+2026-04-09 13:53:59,034 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-04-09 13:53:59,034 | [32mINFO[0m | main | lifespan:43 | Cache service ready
+2026-04-09 13:53:59,036 | [32mINFO[0m | main | lifespan:45 | Application ready!

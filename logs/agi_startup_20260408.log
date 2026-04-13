@@ -1,0 +1,3 @@
+2026-04-08 20:12:30,129 | [32mINFO[0m | services.export_service | generate_pdf:378 | PDF generated: 6787 bytes
+2026-04-08 20:17:53,410 | [32mINFO[0m | services.export_service | generate_pdf:378 | PDF generated: 6787 bytes
+2026-04-08 20:17:53,569 | [32mINFO[0m | services.export_service | generate_docx:597 | DOCX generated: 37952 bytes

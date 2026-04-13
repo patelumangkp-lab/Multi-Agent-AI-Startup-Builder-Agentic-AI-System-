@@ -1,0 +1,885 @@
+2026-03-26 10:06:02,004 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-26 10:06:02,009 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-26 10:06:02,774 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-26 10:06:04,737 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-26 10:06:04,740 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-26 10:06:04,986 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-26 10:06:05,495 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-26 10:06:05,498 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-26 10:06:05,499 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-26 10:06:09,723 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-26 10:06:09,724 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-26 10:06:09,724 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-26 10:08:00,642 | [32mINFO[0m | api.routes | generate_startup:71 | Created startup #1: AI-powered smart home hub that proactively predict...
+2026-03-26 10:08:00,647 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:306 | Starting workflow for startup #1
+2026-03-26 10:08:00,649 | [32mINFO[0m | agents.manager_agent | analyze_idea:45 | Manager Agent: Analyzing startup idea
+2026-03-26 10:08:00,649 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:08:01,574 | [32mINFO[0m | api.routes | websocket_endpoint:250 | WebSocket connected for startup #1
+2026-03-26 10:08:01,894 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1236 chars)
+2026-03-26 10:08:01,895 | [32mINFO[0m | agents.planner_agent | create_plan:48 | Planner Agent: Creating execution plan
+2026-03-26 10:08:01,897 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 1)
+2026-03-26 10:08:02,573 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:08:04,588 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 2)
+2026-03-26 10:08:04,853 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:08:08,875 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 3)
+2026-03-26 10:08:09,021 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 47.009889283s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "47s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:08:09,022 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: planning, attempt: 1)
+2026-03-26 10:08:09,840 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1506 chars)
+2026-03-26 10:08:09,842 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'market_research'
+2026-03-26 10:08:09,844 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'product_generator'
+2026-03-26 10:08:09,845 | [32mINFO[0m | skills.product_generator | execute:65 | Product Generator Skill: Creating product plan
+2026-03-26 10:08:09,845 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:08:09,846 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'tech_architecture'
+2026-03-26 10:08:09,847 | [32mINFO[0m | skills.tech_architecture | execute:72 | Tech Architecture Skill: Designing system
+2026-03-26 10:08:09,848 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:08:09,849 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'marketing_strategy'
+2026-03-26 10:08:09,849 | [32mINFO[0m | skills.marketing_strategy | execute:73 | Marketing Strategy Skill: Creating GTM plan
+2026-03-26 10:08:09,849 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:08:09,850 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'finance_projection'
+2026-03-26 10:08:09,851 | [32mINFO[0m | skills.finance_projection | execute:88 | Finance Projection Skill: Building financial model
+2026-03-26 10:08:09,852 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:08:09,989 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:08:10,073 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:08:12,010 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:08:12,082 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:08:12,152 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:08:12,224 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:08:12,532 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (3440 chars)
+2026-03-26 10:08:12,533 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'finance_projection' completed
+2026-03-26 10:08:12,634 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (4539 chars)
+2026-03-26 10:08:12,635 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'tech_architecture' completed
+2026-03-26 10:08:13,250 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 6 results for: Technology market size growth trends 2025 2026 for
+2026-03-26 10:08:16,163 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:08:16,219 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:08:16,324 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\nPlease retry in 39.716861657s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "39s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:08:16,325 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:08:16,347 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 9 results for: top companies startups Technology tech-savvy homeo
+2026-03-26 10:08:16,349 | [32mINFO[0m | skills.market_research | execute:74 | Market Research Skill: Executing analysis
+2026-03-26 10:08:16,350 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:08:16,368 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 39.669026845s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "39s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:08:16,369 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:08:19,170 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (3898 chars)
+2026-03-26 10:08:19,174 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'market_research' completed
+2026-03-26 10:08:28,619 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (6392 chars)
+2026-03-26 10:08:28,621 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'product_generator' completed
+2026-03-26 10:08:53,704 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (5496 chars)
+2026-03-26 10:08:53,705 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'marketing_strategy' completed
+2026-03-26 10:08:53,705 | [32mINFO[0m | agents.executor_agent | execute_skills:55 | Executor: All skills completed. 5 results collected.
+2026-03-26 10:08:53,706 | [32mINFO[0m | agents.critic_agent | critique_startup:56 | Critic Agent: Evaluating startup plan
+2026-03-26 10:08:53,707 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:08:55,043 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1361 chars)
+2026-03-26 10:08:55,047 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:315 | Workflow completed for startup #1 — Score: 75.0
+2026-03-26 10:08:55,049 | [32mINFO[0m | api.routes | run_workflow:107 | Workflow completed and saved for startup #1
+2026-03-26 10:22:41,659 | [32mINFO[0m | api.routes | websocket_endpoint:259 | WebSocket disconnected for startup #1
+2026-03-26 10:22:56,223 | [32mINFO[0m | api.routes | generate_startup:71 | Created startup #1: event playing...
+2026-03-26 10:22:56,225 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:306 | Starting workflow for startup #1
+2026-03-26 10:22:56,225 | [32mINFO[0m | agents.manager_agent | analyze_idea:45 | Manager Agent: Analyzing startup idea
+2026-03-26 10:22:56,225 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:22:56,809 | [32mINFO[0m | api.routes | websocket_endpoint:250 | WebSocket connected for startup #1
+2026-03-26 10:22:57,676 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1071 chars)
+2026-03-26 10:22:57,679 | [32mINFO[0m | agents.planner_agent | create_plan:48 | Planner Agent: Creating execution plan
+2026-03-26 10:22:57,680 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 1)
+2026-03-26 10:22:58,231 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:23:00,239 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 2)
+2026-03-26 10:23:00,386 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:23:04,388 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 3)
+2026-03-26 10:23:04,602 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 51.517439317s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "51s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:23:04,603 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: planning, attempt: 1)
+2026-03-26 10:23:05,876 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1731 chars)
+2026-03-26 10:23:05,879 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'market_research'
+2026-03-26 10:23:05,880 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'product_generator'
+2026-03-26 10:23:05,880 | [32mINFO[0m | skills.product_generator | execute:65 | Product Generator Skill: Creating product plan
+2026-03-26 10:23:05,881 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:23:05,881 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'tech_architecture'
+2026-03-26 10:23:05,881 | [32mINFO[0m | skills.tech_architecture | execute:72 | Tech Architecture Skill: Designing system
+2026-03-26 10:23:05,881 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:23:05,883 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'marketing_strategy'
+2026-03-26 10:23:05,883 | [32mINFO[0m | skills.marketing_strategy | execute:73 | Marketing Strategy Skill: Creating GTM plan
+2026-03-26 10:23:05,883 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:23:05,885 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'finance_projection'
+2026-03-26 10:23:05,885 | [32mINFO[0m | skills.finance_projection | execute:88 | Finance Projection Skill: Building financial model
+2026-03-26 10:23:05,885 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:23:06,171 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:23:06,462 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:23:08,174 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:23:08,325 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:23:08,471 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:23:08,596 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:23:08,962 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (3783 chars)
+2026-03-26 10:23:08,967 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'finance_projection' completed
+2026-03-26 10:23:09,325 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (5650 chars)
+2026-03-26 10:23:09,326 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'tech_architecture' completed
+2026-03-26 10:23:09,531 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 6 results for: Entertainment and Events market size growth trends
+2026-03-26 10:23:12,334 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:23:12,498 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 43.559826639s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "43s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:23:12,499 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:23:12,588 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:23:12,912 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 9 results for: top companies startups Entertainment and Events Ev
+2026-03-26 10:23:12,913 | [32mINFO[0m | skills.market_research | execute:74 | Market Research Skill: Executing analysis
+2026-03-26 10:23:12,913 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:23:12,923 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 43.334571501s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "43s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:23:12,923 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:23:15,754 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (5411 chars)
+2026-03-26 10:23:15,754 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'market_research' completed
+2026-03-26 10:23:48,115 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (5200 chars)
+2026-03-26 10:23:48,123 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'marketing_strategy' completed
+2026-03-26 10:24:13,207 | [33mWARNING[0m | services.llm_service | generate:208 | Provider openrouter failed (attempt 1): 
+2026-03-26 10:24:13,207 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: creative, attempt: 1)
+2026-03-26 10:24:17,557 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (4711 chars)
+2026-03-26 10:24:17,558 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'product_generator' completed
+2026-03-26 10:24:17,559 | [32mINFO[0m | agents.executor_agent | execute_skills:55 | Executor: All skills completed. 5 results collected.
+2026-03-26 10:24:17,561 | [32mINFO[0m | agents.critic_agent | critique_startup:56 | Critic Agent: Evaluating startup plan
+2026-03-26 10:24:17,561 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:24:18,792 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1594 chars)
+2026-03-26 10:24:18,798 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:315 | Workflow completed for startup #1 — Score: 75.0
+2026-03-26 10:24:18,798 | [32mINFO[0m | api.routes | run_workflow:107 | Workflow completed and saved for startup #1
+2026-03-26 10:24:38,487 | [32mINFO[0m | api.routes | generate_startup:71 | Created startup #1: Ai envent playing...
+2026-03-26 10:24:38,491 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:306 | Starting workflow for startup #1
+2026-03-26 10:24:38,492 | [32mINFO[0m | agents.manager_agent | analyze_idea:45 | Manager Agent: Analyzing startup idea
+2026-03-26 10:24:38,493 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:24:39,335 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (992 chars)
+2026-03-26 10:24:39,340 | [32mINFO[0m | agents.planner_agent | create_plan:48 | Planner Agent: Creating execution plan
+2026-03-26 10:24:39,340 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 1)
+2026-03-26 10:24:39,419 | [32mINFO[0m | api.routes | websocket_endpoint:250 | WebSocket connected for startup #1
+2026-03-26 10:24:39,945 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:24:41,972 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 2)
+2026-03-26 10:24:42,110 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:24:46,109 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 3)
+2026-03-26 10:24:46,293 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 9.769467581s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "9s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:24:46,294 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: planning, attempt: 1)
+2026-03-26 10:24:47,315 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1404 chars)
+2026-03-26 10:24:47,320 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'market_research'
+2026-03-26 10:24:47,322 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'product_generator'
+2026-03-26 10:24:47,322 | [32mINFO[0m | skills.product_generator | execute:65 | Product Generator Skill: Creating product plan
+2026-03-26 10:24:47,322 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:24:47,322 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'tech_architecture'
+2026-03-26 10:24:47,322 | [32mINFO[0m | skills.tech_architecture | execute:72 | Tech Architecture Skill: Designing system
+2026-03-26 10:24:47,325 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:24:47,325 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'marketing_strategy'
+2026-03-26 10:24:47,328 | [32mINFO[0m | skills.marketing_strategy | execute:73 | Marketing Strategy Skill: Creating GTM plan
+2026-03-26 10:24:47,330 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 10:24:47,331 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'finance_projection'
+2026-03-26 10:24:47,331 | [32mINFO[0m | skills.finance_projection | execute:88 | Finance Projection Skill: Building financial model
+2026-03-26 10:24:47,331 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:24:47,459 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:24:47,548 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 10:24:49,478 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:24:49,528 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 10:24:49,647 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:24:49,663 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 10:24:50,081 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (4445 chars)
+2026-03-26 10:24:50,083 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'tech_architecture' completed
+2026-03-26 10:24:50,248 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (3680 chars)
+2026-03-26 10:24:50,250 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'finance_projection' completed
+2026-03-26 10:24:50,690 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 6 results for: Event Planning market size growth trends 2025 2026
+2026-03-26 10:24:53,090 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 9 results for: top companies startups Event Planning Corporate Ev
+2026-03-26 10:24:53,090 | [32mINFO[0m | skills.market_research | execute:74 | Market Research Skill: Executing analysis
+2026-03-26 10:24:53,091 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:24:53,657 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:24:53,658 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 10:24:53,797 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 2.260178256s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "2s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:24:53,799 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:24:53,801 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 2.259499016s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "2s"
+      }
+    ]
+  }
+}
+
+2026-03-26 10:24:53,801 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 10:24:56,128 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (5955 chars)
+2026-03-26 10:24:56,130 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'market_research' completed
+2026-03-26 10:25:22,119 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (5645 chars)
+2026-03-26 10:25:22,121 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'marketing_strategy' completed
+2026-03-26 10:25:54,213 | [33mWARNING[0m | services.llm_service | generate:208 | Provider openrouter failed (attempt 1): 
+2026-03-26 10:25:54,215 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: creative, attempt: 1)
+2026-03-26 10:25:58,291 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (5571 chars)
+2026-03-26 10:25:58,293 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'product_generator' completed
+2026-03-26 10:25:58,293 | [32mINFO[0m | agents.executor_agent | execute_skills:55 | Executor: All skills completed. 5 results collected.
+2026-03-26 10:25:58,295 | [32mINFO[0m | agents.critic_agent | critique_startup:56 | Critic Agent: Evaluating startup plan
+2026-03-26 10:25:58,295 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 10:25:59,235 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1260 chars)
+2026-03-26 10:25:59,246 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:315 | Workflow completed for startup #1 — Score: 75.0
+2026-03-26 10:25:59,246 | [32mINFO[0m | api.routes | run_workflow:107 | Workflow completed and saved for startup #1
+2026-03-26 10:26:33,391 | [32mINFO[0m | api.routes | websocket_endpoint:259 | WebSocket disconnected for startup #1
+2026-03-26 11:07:01,111 | [32mINFO[0m | api.routes | websocket_endpoint:259 | WebSocket disconnected for startup #1
+2026-03-26 18:07:30,529 | [32mINFO[0m | main | lifespan:46 | Shutting down services...
+2026-03-26 18:07:30,553 | [32mINFO[0m | main | lifespan:50 | Services shut down
+2026-03-26 18:07:32,363 | [32mINFO[0m | database.db | get_database_url:32 | No DATABASE_URL set — using SQLite fallback
+2026-03-26 18:07:32,364 | [33mWARNING[0m | database.db | get_async_session:89 | Using MockSession due to greenlet failure
+2026-03-26 18:07:32,667 | [32mINFO[0m | services.llm_service | <module>:27 | LLM keys loaded — Groq: YES, Gemini: YES, OpenRouter: YES
+2026-03-26 18:07:32,888 | [32mINFO[0m | main | lifespan:32 | AGI Startup Builder - Initializing...
+2026-03-26 18:07:32,890 | [32mINFO[0m | database.db | init_db:105 | Skipping database initialization (using MockSession)
+2026-03-26 18:07:32,890 | [32mINFO[0m | main | lifespan:36 | Database initialized
+2026-03-26 18:07:37,035 | [33mWARNING[0m | services.cache_service | init:33 | Redis not available (Error Multiple exceptions: [Errno 10061] Connect call failed ('::1', 6379, 0, 0), [Errno 10061] Connect call failed ('127.0.0.1', 6379) connecting to localhost:6379.), using in-memory cache
+2026-03-26 18:07:37,035 | [32mINFO[0m | main | lifespan:40 | Cache service ready
+2026-03-26 18:07:37,035 | [32mINFO[0m | main | lifespan:42 | Application ready!
+2026-03-26 18:12:48,788 | [32mINFO[0m | api.routes | generate_startup:71 | Created startup #1: 2. AI Personal Assistant for Businesses
+
+AI that a...
+2026-03-26 18:12:48,792 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:306 | Starting workflow for startup #1
+2026-03-26 18:12:48,792 | [32mINFO[0m | agents.manager_agent | analyze_idea:45 | Manager Agent: Analyzing startup idea
+2026-03-26 18:12:48,792 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 18:12:49,375 | [32mINFO[0m | api.routes | websocket_endpoint:250 | WebSocket connected for startup #1
+2026-03-26 18:12:50,053 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1199 chars)
+2026-03-26 18:12:50,054 | [32mINFO[0m | agents.planner_agent | create_plan:48 | Planner Agent: Creating execution plan
+2026-03-26 18:12:50,054 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 1)
+2026-03-26 18:12:50,260 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 18:12:52,257 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 2)
+2026-03-26 18:12:52,410 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 18:12:56,407 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: planning, attempt: 3)
+2026-03-26 18:12:56,535 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 3.763352586s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "3s"
+      }
+    ]
+  }
+}
+
+2026-03-26 18:12:56,535 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: planning, attempt: 1)
+2026-03-26 18:12:57,334 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1439 chars)
+2026-03-26 18:12:57,338 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'market_research'
+2026-03-26 18:12:57,338 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'product_generator'
+2026-03-26 18:12:57,338 | [32mINFO[0m | skills.product_generator | execute:65 | Product Generator Skill: Creating product plan
+2026-03-26 18:12:57,338 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 18:12:57,341 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'tech_architecture'
+2026-03-26 18:12:57,341 | [32mINFO[0m | skills.tech_architecture | execute:72 | Tech Architecture Skill: Designing system
+2026-03-26 18:12:57,342 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 18:12:57,342 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'marketing_strategy'
+2026-03-26 18:12:57,342 | [32mINFO[0m | skills.marketing_strategy | execute:73 | Marketing Strategy Skill: Creating GTM plan
+2026-03-26 18:12:57,342 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 1)
+2026-03-26 18:12:57,343 | [32mINFO[0m | agents.executor_agent | run_skill:37 | Executor: Starting skill 'finance_projection'
+2026-03-26 18:12:57,343 | [32mINFO[0m | skills.finance_projection | execute:88 | Finance Projection Skill: Building financial model
+2026-03-26 18:12:57,343 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 18:12:57,476 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 18:12:57,496 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 1/3), retrying in 2s...
+2026-03-26 18:12:59,473 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 18:12:59,508 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 2)
+2026-03-26 18:12:59,603 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 18:12:59,638 | [33mWARNING[0m | services.llm_service | generate:204 | Provider gemini rate-limited (attempt 2/3), retrying in 4s...
+2026-03-26 18:13:00,463 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 6 results for: Productivity Software market size growth trends 20
+2026-03-26 18:13:00,483 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (4338 chars)
+2026-03-26 18:13:00,483 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'tech_architecture' completed
+2026-03-26 18:13:00,963 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (4553 chars)
+2026-03-26 18:13:00,963 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'finance_projection' completed
+2026-03-26 18:13:03,575 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 18:13:03,640 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: gemini (task: creative, attempt: 3)
+2026-03-26 18:13:03,703 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 56.59510853s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "model": "gemini-2.0-flash",
+              "location": "global"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "56s"
+      }
+    ]
+  }
+}
+
+2026-03-26 18:13:03,703 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 18:13:03,788 | [33mWARNING[0m | services.llm_service | generate:208 | Provider gemini failed (attempt 3): Gemini API error 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash\nPlease retry in 56.519415484s.",
+    "status": "RESOURCE_EXHAUSTED",
+    "details": [
+      {
+        "@type": "type.googleapis.com/google.rpc.Help",
+        "links": [
+          {
+            "description": "Learn more about Gemini API quotas",
+            "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+        "violations": [
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count",
+            "quotaId": "GenerateContentInputTokensPerModelPerMinute-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          },
+          {
+            "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier",
+            "quotaDimensions": {
+              "location": "global",
+              "model": "gemini-2.0-flash"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "type.googleapis.com/google.rpc.RetryInfo",
+        "retryDelay": "56s"
+      }
+    ]
+  }
+}
+
+2026-03-26 18:13:03,788 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: openrouter (task: creative, attempt: 1)
+2026-03-26 18:13:04,008 | [32mINFO[0m | services.search_service | search:100 | Tavily search returned 9 results for: top companies startups Productivity Software Small
+2026-03-26 18:13:04,008 | [32mINFO[0m | skills.market_research | execute:74 | Market Research Skill: Executing analysis
+2026-03-26 18:13:04,008 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 18:13:06,939 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (5989 chars)
+2026-03-26 18:13:06,939 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'market_research' completed
+2026-03-26 18:13:52,389 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (6030 chars)
+2026-03-26 18:13:52,390 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'marketing_strategy' completed
+2026-03-26 18:13:52,547 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from openrouter (5516 chars)
+2026-03-26 18:13:52,547 | [32mINFO[0m | agents.executor_agent | run_skill:44 | Executor: Skill 'product_generator' completed
+2026-03-26 18:13:52,548 | [32mINFO[0m | agents.executor_agent | execute_skills:55 | Executor: All skills completed. 5 results collected.
+2026-03-26 18:13:52,548 | [32mINFO[0m | agents.critic_agent | critique_startup:56 | Critic Agent: Evaluating startup plan
+2026-03-26 18:13:52,548 | [32mINFO[0m | services.llm_service | generate:186 | Calling LLM provider: groq (task: analysis, attempt: 1)
+2026-03-26 18:13:54,194 | [32mINFO[0m | services.llm_service | generate:194 | LLM response received from groq (1643 chars)
+2026-03-26 18:13:54,197 | [32mINFO[0m | graph.startup_graph | run_startup_workflow:315 | Workflow completed for startup #1 — Score: 75.0
+2026-03-26 18:13:54,197 | [32mINFO[0m | api.routes | run_workflow:107 | Workflow completed and saved for startup #1
+2026-03-26 18:14:35,843 | [32mINFO[0m | api.routes | websocket_endpoint:259 | WebSocket disconnected for startup #1
